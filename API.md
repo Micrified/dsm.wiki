@@ -29,7 +29,7 @@ The initializer creates or opens the initialization semaphore (as ```/dev/shm/se
 
 ---
 
-```void *dsm_init2 (const char *sid, unsigned int nproc, size_t map_size)```
+~ ```void *dsm_init2 (const char *sid, unsigned int nproc, size_t map_size)```
 
 ---
 
@@ -41,7 +41,7 @@ A variant of ``dsm_init``. This automatically chooses ```d_addr``` to be ```127.
 
 ---
 
-```void dsm_exit (void)```
+~ ```void dsm_exit (void)```
 
 ---
 **Returns**: Nothing.
@@ -52,7 +52,7 @@ The de-initializer function **must** be called once per process if the system is
 
 ---
 
-```void dsm_barrier (void)```
+~ ```void dsm_barrier (void)```
 
 ---
 **Returns**: Nothing.
@@ -61,7 +61,7 @@ The barrier directive blocks the calling process until all scheduled processes h
 
 ---
 
-```void dsm_post_sem (const char *sem_name);```
+~ ```void dsm_post_sem (const char *sem_name);```
 
 ---
 **Returns**: Nothing.
@@ -70,7 +70,7 @@ The post call sends an "up" to the named semaphore identified with ```sem_name``
 
 ---
 
-```void dsm_wait_sem (const char *sem_name);```
+~ ```void dsm_wait_sem (const char *sem_name);```
 
 ---
 **Returns**: Nothing.
